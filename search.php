@@ -134,6 +134,11 @@ $searchCriteria[] = ['並び順', $sortLabels[$sort]];
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>検索結果 | Sora Living</title>
   <link rel="stylesheet" href="style.css?v=20261126-11">
+  <!-- Vercel Web Analytics -->
+  <script>
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  </script>
+  <script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
 <?php include ((basename(__DIR__) === 'admin' ? dirname(__DIR__) : __DIR__) . '/includes/site-brand.php'); ?>

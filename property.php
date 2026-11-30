@@ -66,6 +66,11 @@ if ($hasReferenceImages) {
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title><?= h($property['name']) ?> | Sora Living</title>
   <link rel="stylesheet" href="style.css?v=20261126-10">
+  <!-- Vercel Web Analytics -->
+  <script>
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  </script>
+  <script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
 <?php include ((basename(__DIR__) === 'admin' ? dirname(__DIR__) : __DIR__) . '/includes/site-brand.php'); ?>
