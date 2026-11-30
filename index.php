@@ -19,6 +19,11 @@ $homeProperties = $homePropertyStmt->fetchAll(PDO::FETCH_ASSOC);
     <meta name="description" content="横浜・川崎エリアの賃貸・売買物件探しを、Sora Livingがお手伝いします。学校や駅、価格の条件から物件を検索できます。">
     <title>住まい探し | Sora Living</title>
     <link rel="stylesheet" href="style.css?v=20261126-9">
+    <!-- Vercel Web Analytics -->
+    <script>
+        window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    </script>
+    <script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body class="home-page">
     <a class="skip-link" href="#main-content">本文へ移動</a>
